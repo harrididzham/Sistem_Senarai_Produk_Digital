@@ -1,0 +1,61 @@
+/* Tetapan asas halaman */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Kotak utama sistem */
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Tajuk sistem */
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+/* Reka bentuk butang */
+button {
+    display: block;
+    margin: auto;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+/* Kesan apabila tetikus berada di atas butang */
+button:hover {
+    background: #0056b3;
+}
+
+/* Kad untuk setiap pengguna */
+.user-card {
+    background: #fafafa;
+    border-left: 5px solid #007bff;
+    padding: 15px;
+    margin-top: 10px;
+}
+
+/* Paparan mesej ralat */
+.error {
+    color: red;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Paparan mesej loading */
+#loading {
+    text-align: center;
+    margin-top: 20px;
+}
